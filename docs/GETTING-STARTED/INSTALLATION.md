@@ -8,7 +8,7 @@ title: "Installation"
 
 To install Foil you need:
 
- - PHP 5.4+
+ - PHP 7.1+
  - [Composer](https://getcomposer.org/)
 
 Foil is available on Packagist, so the only thing you need to do is to add it as a dependency for your project.

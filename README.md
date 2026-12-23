@@ -43,7 +43,7 @@ On its side, PHP is already a templating language, but honestly it's not a good 
 
 # Requirements
 
-Foil is framework agnostic, only thing needed is PHP 5.4+ and Composer to add Foil to you PHP project.
+Foil is framework agnostic, only thing needed is PHP 7.1+ and Composer to add Foil to you PHP project.
 
 ---
 

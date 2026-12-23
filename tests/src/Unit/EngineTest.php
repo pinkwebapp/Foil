@@ -29,7 +29,7 @@ class EngineTest extends TestCase
      * @param  string                $render
      * @return \Foil\Engine
      */
-    private function getEngine(Events $events = null, Finder $finder = null, $render = '')
+    private function getEngine(?Events $events = null, ?Finder $finder = null, $render = '')
     {
         /** @var \Foil\Template\Stack|\Mockery\MockInterface $stack */
         $stack = Mockery::mock('Foil\Template\Stack');
